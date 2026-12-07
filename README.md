@@ -18,13 +18,16 @@ Un **agent IA** (`assistant-service`, port 8090) permet de dialoguer en françai
 
 ## 2. Captures des tests
 ![GET /outils](images/tp7-1.png)
+
 *Capture 1 – les 6 services fonctionnent.*
 
 ![GET /outils](images/tp7-2.png)
+
 *Capture 2 – ajout du API KEY.*
 
 ![Dialogue : combien font 8 plus 2](images/tp7-3.png)
 ![Dialogue : combien font 8 plus 2](images/tp7-4.png)
+
 *Capture 3et4 – `GET /chat? multiplie 6 par 7` : réponse de l'agent et trace `MCP produit 6*7` dans la console de calcul-service.*
 
 
